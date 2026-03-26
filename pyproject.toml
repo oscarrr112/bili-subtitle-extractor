@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bili-subtitle-extractor"
+version = "0.1.0"
+description = "从 B站视频硬烧录字幕中提取纯文本"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28",
+    "opencv-python>=4.8",
+    "easyocr>=1.7",
+]
+
+[project.scripts]
+bili-sub = "bili_sub.cli:main"
